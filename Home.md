@@ -69,15 +69,3 @@ dotnet_diagnostic.ARCH020.severity = error
 | ARCH030 | Detect duplicated PackageReference across projects | Maintainability | Info | Nao identificado |
 | ARCH031 | Prefer System.Threading.Lock over object locks | Performance | Warning | Nao identificado |
 | ARCH032 | Avoid duplicated MSBuild properties | Maintainability | Info | Nao identificado |
-
-## Status da documentacao
-
-- [x] Estrutura inicial criada
-- [x] Catalogo de regras mapeado a partir do codigo e README
-- [x] Paginas individuais criadas para ARCH001 a ARCH032
-- [ ] Revisao tecnica pendente
-
-## Pontos A confirmar
-
-> A confirmar: nao foi identificado projeto de CodeFixProvider ou code fixes publicados no repositorio atual.
-> A confirmar: URL final da GitHub Wiki depois de copiar estes arquivos para o repositorio `.wiki.git`.
