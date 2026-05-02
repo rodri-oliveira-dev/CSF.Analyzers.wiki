@@ -1,0 +1,68 @@
+# ARCH028 - Prohibit mutable properties in records
+
+## Resumo
+
+Detecta propriedades mutaveis em records. A regra esta implementada em src/Swa.Analyzers.Core/Rules/Arch028ProhibitMutablePropertiesInRecordsAnalyzer.cs e documentada em docs/rules/ARCH028.md.
+
+## Quando o diagnostico e reportado
+
+O diagnostico e reportado quando o analyzer encontra o padrao descrito no resumo e confirmado pelos testes automatizados da regra. Consulte a heuristica em docs/rules/ARCH028.md para detalhes e limitacoes especificas.
+
+## Exemplo invalido
+
+Exemplo manual identificado em:
+
+~~~text
+src/Swa.Analyzers.SampleApp/Arch028/RecordMutableProperties_Invalid.cs
+~~~
+
+## Exemplo valido
+
+Exemplo manual identificado em:
+
+~~~text
+src/Swa.Analyzers.SampleApp/Arch028/RecordMutableProperties_Valid.cs
+~~~
+
+## Severidade padrao
+
+| Propriedade | Valor |
+|-------------|-------|
+| Categoria | Design |
+| Severidade padrao | Warning |
+| Habilitada por padrao | true |
+
+## Configuracao via EditorConfig
+
+~~~editorconfig
+[*.cs]
+dotnet_diagnostic.ARCH028.severity = warning
+~~~
+
+## Opcoes customizadas
+
+~~~editorconfig
+[*.cs]
+dotnet_diagnostic.ARCH028.allow_non_public_setters = true
+~~~
+
+## Code fix
+
+> Code fix nao identificado para esta regra.
+
+## Falsos positivos conhecidos
+
+Consulte docs/rules/ARCH028.md, secao de limitacoes conhecidas. Quando uma limitacao especifica nao estiver documentada ali:
+
+> A confirmar: falsos positivos conhecidos nao foram identificados.
+
+## Arquivos relacionados
+
+- src/Swa.Analyzers.Core/Rules/Arch028ProhibitMutablePropertiesInRecordsAnalyzer.cs
+- tests/Swa.Analyzers.Tests/Rules/Arch028ProhibitMutablePropertiesInRecordsAnalyzerTests.cs
+- docs/rules/ARCH028.md
+- src/Swa.Analyzers.SampleApp/Arch028
+
+## Observacoes para manutencao
+
+Ao alterar esta regra, mantenha coerentes descriptor, testes, exemplos do SampleApp, documentacao em docs/rules, README quando houver impacto publico e AnalyzerReleases.Unshipped.md quando aplicavel.
