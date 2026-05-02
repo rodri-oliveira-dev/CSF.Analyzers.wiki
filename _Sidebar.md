@@ -19,6 +19,9 @@
 * Operacao
   * [Empacotamento e Publicacao](11-Empacotamento-e-Publicacao)
   * [Versionamento e Changelog](12-Versionamento-e-Changelog)
+
+* Suporte
+  * [Dúvidas Frequentes](16-Duvidas-Frequentes)
   * [Troubleshooting](13-Troubleshooting)
 
 * Comunidade
